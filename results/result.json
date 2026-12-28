@@ -1,0 +1,17 @@
+{
+ "name": "semib_sntg",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8904,
+ "chance": 0.8718,
+ "first10_loss": 0.79332,
+ "last10_loss": 0.01949,
+ "gpu_h": 0.062,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:22",
+ "notes": "SNTG (Luo et al. 2018): mean teacher (0.999, MSE consistency, ramp-up to 10) + smooth neighbours on the teacher graph: pairs with the same teacher label pulled together, others pushed beyond margin 1 (normalised 128-d features, weight 0.4 x ramp); 4000 steps; seed 777"
+}
